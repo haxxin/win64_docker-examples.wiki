@@ -16,4 +16,11 @@ Welcome to the project Wiki. In the pages herein you will find the source conten
 
 ## pages
 
-1. [Wiki: R&D notes](./R&D.md)
+1. [Research & Development](./wiki/R&D)
+2. [Reference Documents](./wiki/RefDocs)
+
+## GitHub Issues
+
+1. [haxxin/win64_docker-examples](https://github.com/haxxin/win64_docker-examples/issues)
+1. [haxxin/vscode-server](https://github.com/haxxin/vscode-server/issues)
+1. [haxxin/template_base](https://github.com/haxxin/template_base/issues)
