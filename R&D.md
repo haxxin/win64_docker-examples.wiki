@@ -7,9 +7,9 @@ This page is being recovered from having been accidentally deleted. My brain sti
 
 ## Signal Chat
 
-**IMPORTANT(JEFF):** This is a copy and paste of a conversation that took place on `2025-04-XX` between a friend and myself. It is more or less verbatim, in the order that it took place.
+**IMPORTANT(JEFF):** This is a copy and paste of a conversation that took place on `2025-04-12` between a friend and myself. It is more or less verbatim, in the order that it took place.
 
-* it's because `cuda` on the `50` builds is based on `sm_120`, newest (windows) [pytorch][90] only supports up to `sm_86` at its core
+* it's because `cuda` on the `50` builds is based on `sm_120`, newest (windows) [pytorch][95] only supports up to `sm_86` at its core
 
 * So the nightly builds and `cuda-12.8` - via new [nvidia cuda docker containers][10] - prioritized matching the [pytorch][90] work that had been done
 
@@ -17,7 +17,7 @@ This page is being recovered from having been accidentally deleted. My brain sti
 
 * They rolled our a giant new [updated driver][0] for the gpus today
 
-* Fixes for the entire toolkit and cuda (for reference [pytorch][90] got their fix posted I think like a month ago?
+* Fixes for the entire toolkit and cuda (for reference [pytorch][95] got their fix posted I think like a month ago?
 
 * This is my planned [instruction guide][100] - I believe its the most cohesive and doesn't start randomly giving commands while jumping from Debian to ubuntu to arch commands
 
