@@ -1,27 +1,22 @@
 
 # Research & Development
 
-## related projects
+These notes represent the origin point that led directly to me creating this git repository! :-)
 
-- [GitHub: haxxin/vscode-server](https://github.com/haxxin/vscode-server.git)
-
-- [GitHub: win64_docker-examples](https://github.com/haxxin/win64_docker-examples.git)
+This page is being recovered from having been accidentally deleted. My brain still holds a fresh copy of this page and thus I am updating it as I find time and of course, memory recall. Excuse the mess in the mean time!
 
 ## Signal Chat
 
-it's because cuda on the 50 builds is based on sm_120, newest (windows) pytorch only supports up to sm_86 at its core
+**IMPORTANT(JEFF):** This is a copy and paste of a conversation that took place on `2025-04-XX` between a friend and myself. It is more or less verbatim, in the order that it took place.
 
-They focused on expediting the fix to the Linux pytorch first because of the WSL feature
+* it's because `cuda` on the `50` builds is based on `sm_120`, newest (windows) [](pytorch) only supports up to `sm_86` at its core
 
-So the nightly builds and `cuda-12.8` - via new nvidia cuda docker containers - prioritized matching the pytorch work that had been done
+* So the nightly builds and `cuda-12.8` - via new nvidia cuda docker containers - prioritized matching the [](pytorch) work that had been done
 
-The nvidia containers - I've got a link somewhere. Nvidia press released instructions and links to each container and each git necessary for the code
+* The [nvidia containers][10] - I've got a link somewhere. Nvidia press released instructions and links to each container and each git necessary for the code
 
-They rolled our a giant new update driver for the gpus today
+* They rolled our a giant new [updated driver][0] for the gpus today
 
-https://github.com/NVIDIA/nvidia-container-toolkit
-
-https://hub.docker.com/r/nvidia/cuda
 
 Fixes for the entire toolkit and cuda (for reference pytorch got their fix posted I think like a month ago?
 
@@ -59,7 +54,17 @@ The NVIDIA Container Toolkit⁠ for Docker is required to run CUDA images.
 
 For `CUDA 10.0`, `nvidia-docker2` -- `v2.1.0` or greater is recommended. It is also recommended to use `Docker 19.03`.
 
+## related projects
+
+- [GitHub: haxxin/vscode-server](https://github.com/haxxin/vscode-server.git)
+
+- [GitHub: win64_docker-examples](https://github.com/haxxin/win64_docker-examples.git)
+
 ## reference documents
 
 - [Docker Docs: Services with 1+ GPUs](https://docs.docker.com/compose/how-tos/gpu-support/#example-of-a-compose-file-for-running-a-service-with-access-to-1-gpu-device)
 
+## foot notes
+
+[0]: https://github.com/NVIDIA/nvidia-container-toolkit
+[10]: https://hub.docker.com/r/nvidia/cuda
