@@ -2,7 +2,7 @@
 title: Docker Examples on Win64
 ---
 
-# win64_docker-examples.git
+# win64_docker-examples
 
 Welcome to the project Wiki. In the pages herein you will find the source content leading up to what you see here in the git repository.
 
