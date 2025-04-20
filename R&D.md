@@ -59,7 +59,8 @@ For `CUDA 10.0`, `nvidia-docker2` -- `v2.1.0` or greater is recommended. It is a
 
 [0]: https://github.com/NVIDIA/nvidia-container-toolkit
 [10]: https://hub.docker.com/r/nvidia/cuda
-[90]: pytorch
+[90]: https://hub.docker.com/r/pytorch/pytorch/tags
+[95]: https://github.com/pytorch/pytorch/
 
 [20]: https://gitlab.com/nvidia/container-images/cuda/-/issues/158
 
