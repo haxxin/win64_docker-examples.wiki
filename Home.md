@@ -16,8 +16,8 @@ Welcome to the project Wiki. In the pages herein you will find the source conten
 
 ## pages
 
-1. [Research & Development](./wiki/R&D)
-2. [Reference Documents](./wiki/RefDocs)
+1. [Research & Development](https://github.com/haxxin/win64_docker-examples/wiki/R&D)
+1. [Reference Documents](https://github.com/haxxin/win64_docker-examples/wiki/RefDocs)
 
 ## GitHub Issues
 
