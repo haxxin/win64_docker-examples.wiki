@@ -12,3 +12,27 @@ The following hyperlinks are in no particular order. I am collecting these links
 1. [DebianWiki: Visual Studio Code](https://wiki.debian.org/VisualStudioCode)
 1. [DockerHub: Debian Images](https://hub.docker.com/_/debian/tags)
 1. [Docker Hub: itaru2622/vscode](https://hub.docker.com/r/itaru2622/vscode)
+
+## WSL2
+
+**TODO(JEFF):** We must test some of the proposed fixes for resolving the performance issues involved with crossing the filesystem barriers between Linux and Windows kernels. I believe that the solution exists within these links below.
+
+In short, the proposed solutions involve setting up [VSCode][] with the Remote Tunnel extension (Windows) that is then directed at an install of vscode on WSL2 already listening for inbound connections. Once filesystem access is established like so, one can setup additional extensions, such as the official Docker extension for [VScode][] for extra convenience (service control without terminal).
+
+```sh
+\\wsl2.localhost\Debian\     
+```
+
+1. https://pomeroy.me/2023/12/how-i-fixed-wsl-2-filesystem-performance-issues/
+
+2. https://superuser.com/questions/1114341/windows-10-ubuntu-bash-shell-how-do-i-mount-other-windows-drives
+
+3. https://askubuntu.com/questions/1340815/moving-files-between-wsl-and-windows
+
+4. https://learn.microsoft.com/en-us/windows/wsl/systemd
+
+5. https://stackoverflow.com/questions/68972448/why-is-wsl-extremely-slow-when-compared-with-native-windows-npm-yarn-processing
+
+6. https://www.reddit.com/r/wsl2/comments/171793u/windows_wsl2_poor_file_system_performance/
+
+7. https://news.ycombinator.com/item?id=33629826
