@@ -41,9 +41,14 @@ The `Dockerfiles` for the images are open-source and licensed under **3-clause B
 
 ### NVIDIA Container Toolkit
 
-The NVIDIA Container Toolkit⁠ for Docker is required to run CUDA images.
+The [NVIDIA Container Toolkit⁠ for Docker][0] is required to run CUDA images.
 
-For `CUDA 10.0`, `nvidia-docker2` -- `v2.1.0` or greater is recommended. It is also recommended to use `Docker 19.03`.
+For `CUDA 10.0`, [nvidia-docker2][10] -- `v2.1.0` or greater is recommended. It is also recommended to use `Docker 19.03`.
+
+#### initial setup guide
+
+1. [container-toolkit: install guide](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html)
+1. [container-toolkit: sample workload](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/sample-workload.html)
 
 ## related projects
 
