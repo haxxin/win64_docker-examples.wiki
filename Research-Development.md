@@ -89,7 +89,7 @@ this should be *interesting* to say the least.
 Manjaro Linux, KDE Edition; Arch Linux derived
 
 |Make|Model|Chipset|VRAM|Driver|CUDA|Notes|
-|----|-----|-------|------|----|-----|
+|----|-----|-------|----|------|----|-----|
 |MSI|GT 710|Kepler XXX|2GB|470.256.02|11.4|*...*|
 
 **TODO(JEFF):** Verify the chipset number; Kepler ...
@@ -129,5 +129,5 @@ any virtualization layer hoops.
 Windows 11 "Pro" Edition
 
 |Make|Model|Chipset|VRAM|Driver|CUDA|Notes|
-|----|-----|-------|------|----|-----|
-
+|----|-----|-------|----|------|----|-----|
+|PNY|5070 TI XLR8|16GB|XXX.XX|XX.XX|*...*|
