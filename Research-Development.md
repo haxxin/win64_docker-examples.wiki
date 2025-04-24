@@ -110,7 +110,7 @@ Windows version: 10.0.22631.5189
 ```
 
 |Make|Model|Chipset|VRAM|Driver|CUDA|Notes|
-|----|-----|-------|------|----|-----|
+|----|-----|-------|----|------|----|-----|
 |MSI|GT 710|Kepler XXX|2GB|570.x|XXX|*...*|
 
 **TODO(JEFF):** Verify Driver & CUDA revisions
@@ -130,4 +130,4 @@ Windows 11 "Pro" Edition
 
 |Make|Model|Chipset|VRAM|Driver|CUDA|Notes|
 |----|-----|-------|----|------|----|-----|
-|PNY|5070 TI XLR8|16GB|XXX.XX|XX.XX|*...*|
+|PNY|NVIDIA 5070 TI XLR8|16GB|XXX.XX|XX.XX|*...*|
