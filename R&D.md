@@ -98,6 +98,17 @@ Manjaro Linux, KDE Edition; Arch Linux derived
 
 Windows 11 "Home" Edition
 
+```
+# wsl --version
+WSL version: 2.4.13.0
+Kernel version: 5.15.167.4-1
+WSLg version: 1.0.65
+MSRDC version: 1.2.5716
+Direct3D version: 1.611.1-81528511
+DXCore version: 10.0.26100.1-240331-1435.ge-release
+Windows version: 10.0.22631.5189
+```
+
 |Make|Model|Chipset|VRAM|Driver|CUDA|Notes|
 |----|-----|-------|------|----|-----|
 |MSI|GT 710|Kepler XXX|2GB|570.x|XXX|*...*|
