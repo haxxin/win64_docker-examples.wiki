@@ -71,3 +71,52 @@ For `CUDA 10.0`, [nvidia-docker2][10] -- `v2.1.0` or greater is recommended. It 
 
 [100]: https://www.docker.com/blog/stable-diffusion-and-docker-on-wsl2/
 
+## reference hardware specs
+
+### Jeff (myself)
+
+I, Jeff, run a virtualized environment and use the same GPU on both
+*"workstations"* (VMs) by booting into one or the other environment, dependent
+upon my needs at the moment. Sadly, as I write this, my GT 710 really is the
+best option for me to try this locally :-( My GPU represents the first generation
+of the CUDA Compute platform (!) and my expectations are rather low here, but
+this should be *interesting* to say the least.
+
+#### GPUs
+
+##### Linux
+
+Manjaro Linux, KDE Edition; Arch Linux derived
+
+|Make|Model|Chipset|VRAM|Driver|CUDA|Notes|
+|----|-----|-------|------|----|-----|
+|MSI|GT 710|Kepler XXX|2GB|470.256.02|11.4|*...*|
+
+**TODO(JEFF):** Verify the chipset number; Kepler ...
+
+##### Windows
+
+Windows 11 "Home" Edition
+
+|Make|Model|Chipset|VRAM|Driver|CUDA|Notes|
+|----|-----|-------|------|----|-----|
+|MSI|GT 710|Kepler XXX|2GB|570.x|XXX|*...*|
+
+**TODO(JEFF):** Verify Driver & CUDA revisions
+
+### Michael
+
+Michael has potentially more than one GPU to test, and more importantly,
+modern hardware to choose from in any case. His environment is simplified
+as compared to my own, and most importantly, boots into Windows without
+any virtualization layer hoops.
+
+#### GPUs
+
+##### Windows
+
+Windows 11 "Pro" Edition
+
+|Make|Model|Chipset|VRAM|Driver|CUDA|Notes|
+|----|-----|-------|------|----|-----|
+
