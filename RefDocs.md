@@ -5,6 +5,7 @@ The following hyperlinks are in no particular order. I am collecting these links
 
 ## hyperlinks cache
 
+1. [WSL: systemd](https://learn.microsoft.com/en-us/windows/wsl/systemd)
 1. [Docker Docs: compose-file spec](https://docs.docker.com/reference/compose-file/)
 2. [Docker Docs: Dockerfile](https://docs.docker.com/reference/dockerfile/#)
 1. [Docker Compose Reference: GPU Support](https://docs.docker.com/compose/how-tos/gpu-support/#example-of-a-compose-file-for-running-a-service-with-access-to-1-gpu-device)
@@ -27,9 +28,9 @@ In short, the proposed solutions involve setting up [VSCode][] with the Remote T
 
 2. https://superuser.com/questions/1114341/windows-10-ubuntu-bash-shell-how-do-i-mount-other-windows-drives
 
-3. https://askubuntu.com/questions/1340815/moving-files-between-wsl-and-windows
+3. https://anthony-f-tannous.medium.com/wsl2-how-to-prepare-and-attach-virtual-drives-vhd-ac17b1fc7a61
 
-4. https://learn.microsoft.com/en-us/windows/wsl/systemd
+4. https://askubuntu.com/questions/1340815/moving-files-between-wsl-and-windows
 
 5. https://stackoverflow.com/questions/68972448/why-is-wsl-extremely-slow-when-compared-with-native-windows-npm-yarn-processing
 
