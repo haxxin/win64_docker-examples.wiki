@@ -7,7 +7,7 @@ This page is being recovered from having been accidentally deleted. My brain sti
 
 ## Signal Chat
 
-**IMPORTANT(JEFF):** This is a copy and paste of a conversation that took place on `2025-04-12` between a friend and myself. It is more or less verbatim, in the order that it took place.
+**IMPORTANT(JEFF):** This is a copy and paste of a conversation that took place on `2025-04-16` between a friend and myself. It is more or less verbatim, in the order that it took place.
 
 * it's because `cuda` on the `50` builds is based on `sm_120`, newest (windows) [pytorch][95] only supports up to `sm_86` at its core
 
