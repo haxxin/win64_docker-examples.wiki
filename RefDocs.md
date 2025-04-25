@@ -14,6 +14,9 @@ The following hyperlinks are in no particular order. I am collecting these links
 1. [DockerHub: Debian Images](https://hub.docker.com/_/debian/tags)
 1. [Docker Hub: itaru2622/vscode](https://hub.docker.com/r/itaru2622/vscode)
 
+1. https://stackoverflow.com/questions/72356527/nvidia-smi-gives-an-error-inside-of-a-docker-container
+2. https://stackoverflow.com/questions/69586539/why-does-nvidia-smi-show-same-cuda-version-and-driver-version-both-inside-and-ou
+
 ## WSL2
 
 **TODO(JEFF):** We must test some of the proposed fixes for resolving the performance issues involved with crossing the filesystem barriers between Linux and Windows kernels. I believe that the solution exists within these links below.
