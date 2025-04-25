@@ -130,4 +130,5 @@ Windows 11 "Pro" Edition
 
 |Make|Model|Chipset|VRAM|Driver|CUDA|Notes|
 |----|-----|-------|----|------|----|-----|
-|PNY|NVIDIA 5070 TI XLR8|16GB|XXX.XX|XX.XX|*...*|
+|PNY|RTX 4080-S XLR8|16GB|XX.XX|XX.XX|*..*|
+|Gigabyte|RTX 5070 TI Aero Ice OC SFF
