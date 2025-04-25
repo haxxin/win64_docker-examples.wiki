@@ -58,6 +58,8 @@ For `CUDA 10.0`, [nvidia-docker2][10] -- `v2.1.0` or greater is recommended. It 
 
 ## reference documents
 
+- [Microsoft Brings Native PyTorch ARM Support to Windows Devices](https://www.neowin.net/news/microsoft-brings-native-pytorch-arm-support-to-windows-devices/)
+
 - [Docker Docs: Services with 1+ GPUs](https://docs.docker.com/compose/how-tos/gpu-support/#example-of-a-compose-file-for-running-a-service-with-access-to-1-gpu-device)
 
 ## foot notes
